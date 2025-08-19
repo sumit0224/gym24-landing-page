@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym24 Portal</title>
+  <link rel="stylesheet" href="portal.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">GYM<span>24</span> Portal</div>
+      <div class="hamburger" id="hamburger">☰</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#workout">Workout Plans</a></li>
+        <li><a href="#diet">Diet</a></li>
+        <li><a href="#trainer">Trainer</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero portal-hero">
+    <div class="hero-content">
+      <h1>Welcome to the Gym24 Portal</h1>
+      <p>Manage your membership, explore workout plans, access diet charts, and connect with trainers.</p>
+    </div>
+  </section>
+
+  <!-- Membership -->
+  <section id="membership" class="membership">
+    <h2>Your Membership</h2>
+    <div class="plans">
+      <div class="plan"><h3>Current Plan</h3><p>1 Month 24/7</p></div>
+      <div class="plan"><h3>Upgrade</h3><p>In Shape Program</p></div>
+    </div>
+  </section>
+
+  <!-- Workout -->
+  <section id="workout" class="workout">
+    <h2>Workout Plans</h2>
+    <div class="plans">
+      <div class="plan" onclick="openModal('strength')"><h3>Strength</h3><p>Click to view</p></div>
+      <div class="plan" onclick="openModal('cardio')"><h3>Cardio</h3><p>Click to view</p></div>
+      <div class="plan" onclick="openModal('functional')"><h3>Functional</h3><p>Click to view</p></div>
+    </div>
+  </section>
+
+  <!-- Diet -->
+  <section id="diet" class="diet">
+    <h2>Diet Plans</h2>
+    <div class="plans">
+      <div class="plan" onclick="openModal('loss')"><h3>Weight Loss</h3></div>
+      <div class="plan" onclick="openModal('gain')"><h3>Muscle Gain</h3></div>
+      <div class="plan" onclick="openModal('balance')"><h3>Balanced</h3></div>
+    </div>
+  </section>
+
+  <!-- Trainers -->
+  <section id="trainer" class="trainers">
+    <h2>Our Trainers</h2>
+    <div class="trainer-grid">
+      <div class="trainer"><img src="tr1.jpeg" alt=""><p>Victoria Shurpik</p></div>
+      <div class="trainer"><img src="tr2.jpeg" alt=""><p>Elizabeth Lavrinenko</p></div>
+      <div class="trainer"><img src="tr3.jpeg" alt=""><p>Ivan Gladkikh</p></div>
+      <div class="trainer"><img src="tr4.jpeg" alt=""><p>Lyudmila Sabilo</p></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div><h3>Gym24 Portal</h3><p>Workouts • Diet • Trainers</p></div>
+      <div><h3>Quick Links</h3><p><a href="index.html" style="color:#ff0;">Back to Landing Page</a></p></div>
+      <div><h3>Support</h3><p>+375(44)-777-24-12<br>portal@gym24.com</p></div>
+    </div>
+  </footer>
+
+  <!-- Modals -->
+  <div id="strength" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('strength')">&times;</span><h2>Strength Training</h2><img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=800&q=60"><p>3-day split: Bench Press, Squats, Deadlifts, Pull-ups, Overhead Press.</p></div></div>
+  <div id="cardio" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('cardio')">&times;</span><h2>Cardio Plan</h2><img src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&w=800&q=60"><p>HIIT: 30s sprint + 1 min walk (10 rounds). Steady cardio: 40 min jog.</p></div></div>
+  <div id="functional" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('functional')">&times;</span><h2>Functional Training</h2><img src="https://images.unsplash.com/photo-1617196032338-73ac2c3a9a4b?auto=format&fit=crop&w=800&q=60"><p>Kettlebell swings, TRX, battle ropes, box jumps.</p></div></div>
+  <div id="loss" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('loss')">&times;</span><h2>Weight Loss Diet</h2><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=60"><p>Oats, chicken, salmon, salad, nuts & green tea.</p></div></div>
+  <div id="gain" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('gain')">&times;</span><h2>Muscle Gain Diet</h2><img src="https://images.unsplash.com/photo-1606756790138-8a12b8d6de37?auto=format&fit=crop&w=800&q=60"><p>Eggs, rice, steak, protein shakes.</p></div></div>
+  <div id="balance" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('balance')">&times;</span><h2>Balanced Diet</h2><img src="https://images.unsplash.com/photo-1604908177522-432c6af729d4?auto=format&fit=crop&w=800&q=60"><p>Whole grains, lean meats, fresh veggies.</p></div></div>
+
+  <script>
+    const hamburger=document.getElementById('hamburger'),navLinks=document.getElementById('nav-links');
+    hamburger.addEventListener('click',()=>navLinks.classList.toggle('active'));
+    function openModal(id){document.getElementById(id).style.display='flex';}
+    function closeModal(id){document.getElementById(id).style.display='none';}
+  </script>
+
+</body>
+</html>

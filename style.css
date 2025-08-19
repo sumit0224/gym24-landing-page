@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+}
+.navbar .logo {
+  font-size: 26px;
+  font-weight: 700;
+}
+.navbar .logo span {
+  color: #ff0;
+}
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #fff;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.nav-links li a:hover {
+  color: #ff0;
+}
+
+/* Hero */
+.hero {
+  background: url('image.png') no-repeat center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 100px 60px 0;
+}
+.hero-content {
+  max-width: 500px;
+}
+.hero h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  color: #ccc;
+}
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #ff0;
+  color: #000;
+  font-weight: 600;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #e6e600;
+}
+
+/* Sections */
+section {
+  padding: 100px 60px;
+}
+h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* Reasons */
+.reason-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+.reason h3 {
+  color: #ff0;
+  margin-bottom: 10px;
+}
+
+/* Membership */
+.plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+.plan {
+  background: #111;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+.plan:hover {
+  background: #222;
+}
+.plan h3 {
+  margin-bottom: 10px;
+  color: #ff0;
+}
+.plan p {
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+/* About */
+.about {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+.about-text {
+  flex: 1;
+}
+.about-img img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+/* Trainers */
+.trainer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+.trainer {
+  background: #111;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+}
+.trainer img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.trainer p {
+  font-weight: 500;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  padding: 40px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+footer h3 {
+  color: #ff0;
+  margin-bottom: 10px;
+}
+footer p {
+  color: #ccc;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .hero h1 { font-size: 40px; }
+  .hero p { font-size: 16px; }
+}
+@media (max-width: 768px) {
+  .hamburger { display: block; }
+  .nav-links { display: none; flex-direction: column; text-align: right; }
+  .nav-links.active {
+    display: block;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: rgba(0,0,0,0.95);
+    width: 200px;
+    padding: 20px;
+    border-radius: 0 0 0 10px;
+  }
+  .hero {
+    background: url('https://i0.wp.com/www.muscleandfitness.com/wp-content/uploads/2014/03/BarbellBicepsCurl10-222.jpg?quality=86&strip=all') no-repeat center/cover;
+    padding: 80px 30px;
+    height: 90vh;
+  }
+  .hero h1 { font-size: 32px; }
+  .hero p { font-size: 15px; }
+  .about { flex-direction: column; text-align: center; }
+  footer { flex-direction: column; text-align: center; }
+}
+@media (max-width: 480px) {
+  .hero h1 { font-size: 26px; }
+  .hero p { font-size: 14px; }
+  .btn { padding: 12px 20px; font-size: 14px; }
+  section { padding: 60px 20px; }
+}
+/* Portal Hero */
+.portal-hero {
+  background: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 40px;
+  text-align: center;
+}
+.portal-hero .hero-content {
+  max-width: 700px;
+}
+.portal-hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+.portal-hero p {
+  font-size: 18px;
+  color: #ccc;
+}
+
+/* Responsive Portal Hero */
+@media (max-width: 768px) {
+  .portal-hero {
+    background: url('https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.muscleandfitness.com%2Froutine%2Fworkouts%2Fworkout-routines%2Fbest-full-gym-chest-workout%2F&psig=AOvVaw1Co3eDMo1lWmBMIfXKuWX_&ust=1755651223074000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCMizyNfUlY8DFQAAAAAdAAAAABAE') no-repeat center/cover;
+    height: 60vh;
+    padding: 80px 20px;
+  }
+  .portal-hero h1 { font-size: 28px; }
+  .portal-hero p { font-size: 15px; }
+}
+/* Modals */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  padding: 20px;
+}
+.modal-content {
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  text-align: center;
+  color: #fff;
+}
+.modal-content img {
+  width: 100%;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+.modal .close {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+  color: #ff0;
+}

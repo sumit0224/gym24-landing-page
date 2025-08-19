@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym24 Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">GYM<span>24</span></div>
+
+      <!-- Hamburger Button -->
+      <div class="hamburger" id="hamburger">☰</div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#advantages">Advantages</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#trainers">Trainers</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Free trial session <br> with a trainer</h1>
+      <p>Kickstart your fitness journey with a complimentary session led by our expert trainers.</p>
+      <a href="portal.html" class="btn">Visit Gym Portal</a>
+    </div>
+  </section>
+
+  <!-- Reasons to Join -->
+  <section id="advantages" class="reasons">
+    <h2>Reasons to Join</h2>
+    <div class="reason-items">
+      <div class="reason">
+        <h3>15000 sq.m.</h3>
+        <p>A spacious gym with safe distance between equipment.</p>
+      </div>
+      <div class="reason">
+        <h3>200+ Equipment</h3>
+        <p>Premium machines from LifeStyle, Hammer Strength & TechnoGym.</p>
+      </div>
+      <div class="reason">
+        <h3>4 Fitness Zones</h3>
+        <p>Cardio, functional, cycle, boxing & MMA areas.</p>
+      </div>
+      <div class="reason">
+        <h3>Open 24/7</h3>
+        <p>Round-the-clock access including weekends & holidays.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Membership -->
+  <section id="membership" class="membership">
+    <h2>Membership Plans</h2>
+    <div class="plans">
+      <div class="plan"><h3>Trial</h3><p>$0</p><p>Introductory access with trainer guidance.</p></div>
+      <div class="plan"><h3>Easy Start</h3><p>$119</p><p>Unlimited access + trainer support.</p></div>
+      <div class="plan"><h3>Free Time</h3><p>$49</p><p>Daytime gym access.</p></div>
+      <div class="plan"><h3>1 Month 24/7</h3><p>$85</p><p>Full access anytime.</p></div>
+      
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>
+        Gym24 is a premium fitness center with cutting-edge machines 
+        from global leaders like Hammer Strength and TechnoGym. 
+        Our certified trainers create tailored programs to help you 
+        build strength, improve endurance, and transform your lifestyle.
+      </p>
+    </div>
+    <div class="about-img">
+      <img src="Basketball Gym Design Ideas.jpeg" alt="Gym interior">
+    </div>
+  </section>
+
+  <!-- Trainers -->
+  <section id="trainers" class="trainers">
+    <h2>Meet Our Trainers</h2>
+    <div class="trainer-grid">
+      <div class="trainer"><img src="tr1.jpeg" alt=""><p>Victoria Shurpik</p></div>
+      <div class="trainer"><img src="tr2.jpeg" alt=""><p>Elizabeth Lavrinenko</p></div>
+      <div class="trainer"><img src="tr3.jpeg" alt=""><p>Ivan Gladkikh</p></div>
+      <div class="trainer"><img src="tr4.jpeg" alt=""><p>Lyudmila Sabilo</p></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div>
+        <h3>Gym24</h3>
+        <p>Build strength and confidence with expert trainers and world-class facilities.</p>
+      </div>
+      <div>
+        <h3>Address</h3>
+        <p>Minsk, Belarus<br>Dzerzhinsky Avenue 15</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>+375(44)-777-24-12<br>gym24@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS for Hamburger -->
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>
